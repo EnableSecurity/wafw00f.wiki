@@ -1,1 +1,40 @@
-Coming soon
+# Steps to becoming a wafw00f groupie
+
+1. Create a new python script in the plugins directory with the short-name of the check (e.g. `wafname.py`)
+2. Use the template below to get started
+3. Make modifications within the `is_waf` method so that it returns `True` if the WAF is detected, otherwise return False
+4. Test and test some more
+5. Once happy with the results, you are welcome to submit a pull on [github](https://github.com/EnableSecurity/wafw00f/pulls)
+
+That's all!
+
+# Simple template for getting started
+
+```python
+#!/usr/bin/env python
+
+NAME = 'WAF Name'
+
+def is_waf(self):
+    return self.matchheader(('X-Powered-By-WAF', 'regex'))
+```
+
+# Tips
+
+The following tips should help you in getting quickly up to scratch with adding new checks:
+
+1. Check the code in the `plugins` directory, some checks are very simple, others a bit more complex
+2. Sometimes, WAFs will simply reveal themselves all the time through some HTTP header
+3. Other times, they will show themselves only when certain rules are triggered by the "attacks"
+4. Note that each HTTP request and response is cached so that the tool does not emit a huge amount of traffic
+
+# Exposed methods for your checks
+
+When creating new checks, you will want to make use of the following methods:
+
+- `self.matchheader(headermatch, attack=False, ignorecase=True)`
+- `self.matchcookie(match)` which is a shortcut for `self.matchheader(('set-cookie', match))`
+- `self.request(XXX)
+- `self.attacks`
+- `self.normalrequest()`
+- `self.protectedfolder()`
