@@ -30,12 +30,15 @@ The following tips should help you in getting quickly up to scratch with adding 
 
 # Exposed methods for your checks
 
-When creating new checks, you will want to make use of the following methods:
+When creating new checks, you will normally want to make use of one of the following methods:
 
 - `self.matchheader(headermatch, attack=False, ignorecase=True)`, where `headermatch` is a tuple consisting of the header name (case insensitive) and a regular expression to match the value of the header, e.g. `('someheader','^SuperWAF[a-fA-F0-9]$')`. If attack is set to `True`, the matchheader does not send the normal HTTP request, but instead sends the five attack requests. The value of `ignorecase` parameter determines if the regular expression match has a `re.IGNORECASE` flag or not. 
 - `self.matchcookie(match)` which is a shortcut for `self.matchheader(('set-cookie', match))`
-- `self.request(XXX)`
-- `self.attacks`
+
+If you need more flexibility, the `matchheader()` function is making use of the following, which are also accessible from each check:
+
+- `self.request(self, method='GET', path=None, usecache=True, cacheresponse=True, headers=None, comingfromredir=False)`
+- `self.attacks` 
 - `self.normalrequest()`
-- `self.protectedfolder()`
-- `self.invalidhost()`
+
+Note that `self.request` and methods based on it (e.g. `normalrequest()` and functions in `attacks`) makes use of `httplib` and returns an `httplib.HTTPResponse` object.
