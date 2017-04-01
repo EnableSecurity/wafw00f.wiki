@@ -32,9 +32,10 @@ The following tips should help you in getting quickly up to scratch with adding 
 
 When creating new checks, you will want to make use of the following methods:
 
-- `self.matchheader(headermatch, attack=False, ignorecase=True)`
+- `self.matchheader(headermatch, attack=False, ignorecase=True)`, where `headermatch` is a tuple consisting of the header name (case insensitive) and a regular expression to match the value of the header, e.g. `('someheader','^SuperWAF[a-fA-F0-9]$')`. If attack is set to `True`, the matchheader does not send the normal HTTP request, but instead sends the five attack requests. The value of `ignorecase` parameter determines if the regular expression match has a `re.IGNORECASE` flag or not. 
 - `self.matchcookie(match)` which is a shortcut for `self.matchheader(('set-cookie', match))`
-- `self.request(XXX)
+- `self.request(XXX)`
 - `self.attacks`
 - `self.normalrequest()`
 - `self.protectedfolder()`
+- `self.invalidhost()`
