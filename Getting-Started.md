@@ -1,6 +1,6 @@
 ## Compatibility
 ### Python Versions
-WAFW00F is fully compatible with both versions of Python v2.x as well as v3.x. However the support for Python 2.x versions will shortly be dropped due to the [approaching end](http://pythonclock.org) of the version.
+WAFW00F is fully compatible with both versions of Python 2.x as well as 3.x. However the support for Python 2.x versions will shortly be dropped due to the [approaching end](http://pythonclock.org) of the version.
 
 WAFW00F is now totally compatible/stable with __Python 3.x__ (preferably >= 3.4) versions at present.
 
