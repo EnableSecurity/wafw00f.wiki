@@ -20,9 +20,10 @@ Following are the dependencies that WAFW00F engine requires:
 Rest of the Python libraries used by WAFW00F are standard libraries which come pre-installed with a Python 3.x interpreter.
 
 ## Installation
-> If you're using some Debian based distros like Kali Linux, you'll find pre-built packages. To install, just simply type in `apt-get install wafw00f`.
+> If you're using some Debian based distros like Kali Linux, you will find pre-built packages. To install, just simply type in `apt-get install wafw00f`.
 
 For other distros:  
+
 ➲ Clone the repository locally and navigate to the directory.
 ```
 git clone https://github.com/enablesecurity/wafw00f.git
