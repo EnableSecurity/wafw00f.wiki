@@ -23,3 +23,5 @@ Pull requests other than these (eg. adding a new banner) will __NOT__ be enterta
 - The Python indentation should be __4 spaces__. 
 - The code should be licensed under the same [BSD 3 Clause](https://github.com/enablesecurity/wafw00f/blob/master/LICENSE) license.
 - Well documented code is appreciated, so that other folks will know whats going on under the hood.
+
+Next, you might want to have a look at [contributing new plugins](https://github.com/EnableSecurity/wafw00f/wiki/Writing-New-WAF-Checks) to WAFW00F.
