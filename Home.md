@@ -30,5 +30,5 @@ This is the normal usage guide for WAFW00F.
 - [Contributing](https://github.com/enablesecurity/wafw00f/wiki/Contributing)
     - [Conditions](https://github.com/enablesecurity/wafw00f/wiki/Contributing#conditions)
     - [New Pull Requests](https://github.com/enablesecurity/wafw00f/wiki/Contributing#for-new-pull-requests)
-    - [](https://github.com/enablesecurity/wafw00f/wiki/Contributing#code-contribution-tips)
-- [Writing New WAF Checks]()
+    - [Code Contribution Tips](https://github.com/enablesecurity/wafw00f/wiki/Contributing#code-contribution-tips)
+- [Writing New WAF Checks](https://github.com/EnableSecurity/wafw00f/wiki/Writing-New-WAF-Checks)
