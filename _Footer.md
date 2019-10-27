@@ -1,1 +1,1 @@
-Last Updated - 27/10/2019, 2019 by [@0xInfection](https://github.com/0xInfection)
+Last Updated - 27/10/2019 by [@0xInfection](https://github.com/0xInfection)
