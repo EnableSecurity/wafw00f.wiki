@@ -27,4 +27,8 @@ This is the normal usage guide for WAFW00F.
 - [Version & License](https://github.com/EnableSecurity/wafw00f/wiki/Usage#version)
 
 ### For Developers
-- [How to write new WAF checks](How-to-write-new-WAF-checks)
+- [Contributing](https://github.com/enablesecurity/wafw00f/wiki/Contributing)
+    - [Conditions](https://github.com/enablesecurity/wafw00f/wiki/Contributing#conditions)
+    - [New Pull Requests](https://github.com/enablesecurity/wafw00f/wiki/Contributing#for-new-pull-requests)
+    - [](https://github.com/enablesecurity/wafw00f/wiki/Contributing#code-contribution-tips)
+- [Writing New WAF Checks]()
