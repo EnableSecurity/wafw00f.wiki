@@ -99,7 +99,7 @@ This option helps set the verbosity level of the output. You can supply multiple
 wafw00f http://example.com -v -v
 ```
 
-### WAFW00F Version
+### Version
 Option: `-V` or `--version`
 
 This option displays the current version of WAFW00F from [`wafw00f/__init__.py`](https://github.com/EnableSecurity/wafw00f/blob/master/wafw00f/__init__.py) which you're using.
