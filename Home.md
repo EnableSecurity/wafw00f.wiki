@@ -1,5 +1,3 @@
-> UNDER CONSTRUCTION. Visit later. :)
-
 Welcome to the [__WAFW00F Wiki__](https://github.com/enablesecurity/wafw00f/wiki/)!
 
 <img src="https://camo.githubusercontent.com/2ea023fb2e416ac0d9519c64f7dd8f426e47e9cf/68747470733a2f2f692e696d6775722e636f6d2f7541677034396f2e706e67" alt="wafw00f-logo">
@@ -15,4 +13,18 @@ Knowing the basics and compatibilities and setting WAFW00F up.
     - [Dependencies](https://github.com/enablesecurity/wafw00f/wiki/Getting-Started#dependencies)
 - [Installation](https://github.com/enablesecurity/wafw00f/wiki/Getting-Started#installation)
 
-[How to write new WAF checks](How-to-write-new-WAF-checks)
+### [Usage](https://github.com/enablesecurity/wafw00f/wiki/Usage)
+This is the normal usage guide for WAFW00F.
+- [Arguments List](https://github.com/EnableSecurity/wafw00f/wiki/Usage#arguments-list)
+- [Testing A Single Target](https://github.com/EnableSecurity/wafw00f/wiki/Usage#testing-a-single-url)
+- [Testing Multiple Targets](https://github.com/EnableSecurity/wafw00f/wiki/Usage#testing-multiple-urls)
+- [Testing For A Single WAF Instance](https://github.com/EnableSecurity/wafw00f/wiki/Usage#testing-for-a-single-waf-instance)
+- [Testing For All Possible WAF Instances](https://github.com/EnableSecurity/wafw00f/wiki/Usage#testing-for-all-possible-waf-instances)
+- [Using Custom Headers](https://github.com/EnableSecurity/wafw00f/wiki/Usage#adding-custom-headers)
+- [Using Proxies](https://github.com/EnableSecurity/wafw00f/wiki/Usage#using-proxies)
+- [Listing All Supported WAFs](https://github.com/EnableSecurity/wafw00f/wiki/Usage#listing-all-supported-wafs)
+- [Controlling Verbosity](https://github.com/EnableSecurity/wafw00f/wiki/Usage#controlling-verbosity)
+- [Version & License](https://github.com/EnableSecurity/wafw00f/wiki/Usage#version)
+
+### For Developers
+- [How to write new WAF checks](How-to-write-new-WAF-checks)
