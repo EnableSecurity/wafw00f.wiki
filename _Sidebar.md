@@ -1,4 +1,4 @@
-### XSRFProbe Wiki Index
+### WAFW00F Wiki Index
 - [Home](https://github.com/enablesecurity/wafw00f/wiki) - Welcome to WAFW00F Wiki!
 - [Getting Started](https://github.com/enablesecurity/wafw00f/wiki/Getting-Started) - Getting started and setting up WAFW00F.
 - [Usage](https://github.com/enablesecurity/wafw00f/wiki/General-Usage) - Basic usage of WAFW00F.
