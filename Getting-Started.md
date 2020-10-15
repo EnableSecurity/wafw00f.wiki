@@ -21,6 +21,7 @@ Rest of the Python libraries used by WAFW00F are standard libraries which come p
 
 ## Installation
 > If you're using some Debian based distros like Kali Linux, you will find pre-built packages. To install, just simply type in `apt-get install wafw00f`.
+> Do note that we do not build these packages and therefore cannot provide support for this installation method.
 
 For other distros:  
 
